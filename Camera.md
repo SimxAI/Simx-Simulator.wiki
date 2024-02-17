@@ -1,6 +1,6 @@
 # Camera
 
-A monoDrive Camera Sensor can support six different image types:
+A SimXai Camera Sensor can support six different image types:
 
 - **RGB:** A three channel image of the scene
 - **Grayscale:** A single channel grayscale image of the scene
@@ -551,7 +551,7 @@ Provides a 360 view of the scene.
 
 <div class="img_container">
   <video class='wide_img' height=400px muted autoplay loop>
-    <source src="https://cdn.monodrive.io/QP-360.mov" type="video/mp4">
+    <source src="https://cdn.SimXai.io/QP-360.mov" type="video/mp4">
   </video>
 </div> 
 
@@ -633,7 +633,7 @@ Provides a 360 view of the scene.
 
 ## Raw Output
 
-The total sensor output will be 12 bytes for the monoDrive sensor header plus 
+The total sensor output will be 12 bytes for the SimXai sensor header plus 
 the total number of bytes for the image defined as:
 
 ```bash
@@ -805,7 +805,7 @@ A Camera's coordinate reference system is used in relation to Unreal Engine.
 
 ## Color Filter Arrays (Bayer)
 
-Real cameras generate RAW images before demosaicing (debayering) into RGB. The monoDrive simulator is able to generate RAW images with any red, green, blue, and clear 2x2 filter pattern at runtime in the monoDrive client API. The demosaicing process on real cameras introduces several different artifacts that your perception system has been trained with and from real camera images. 
+Real cameras generate RAW images before demosaicing (debayering) into RGB. The SimXai simulator is able to generate RAW images with any red, green, blue, and clear 2x2 filter pattern at runtime in the SimXai client API. The demosaicing process on real cameras introduces several different artifacts that your perception system has been trained with and from real camera images. 
 
 To enable color filter, set `use_cfa` to `true`, and select a cfa type such as "rccc" or any combination of r, g, b, or c.
 
@@ -847,7 +847,7 @@ More information can be found on [Multi-Viewport Page](../Multi-viewport/)
 
 ## Real-Time Ray Tracing Tuning
 
-The maps available out of the box in monoDrive have been better tuned for Real-Time Ray Tracing. Real-Time Ray Tracing allows for accurate real-time reflections, better dynamic shadows, and ambient occlusion at the cost of frame rate on lower end machines. The primary viewport also defaults to ray tracing disabled but can be enabled by selecting the post processing volume in the map of interest and turning on ray traced ambient occlusion and ray traced reflections.
+The maps available out of the box in SimXai have been better tuned for Real-Time Ray Tracing. Real-Time Ray Tracing allows for accurate real-time reflections, better dynamic shadows, and ambient occlusion at the cost of frame rate on lower end machines. The primary viewport also defaults to ray tracing disabled but can be enabled by selecting the post processing volume in the map of interest and turning on ray traced ambient occlusion and ray traced reflections.
 
 For better performance, the camera sensors default to `ray_tracing_enable: false`, but `ray_tracing_enable: true` can be set or added in the configuration at runtime to enable real time ray tracing. 
 
