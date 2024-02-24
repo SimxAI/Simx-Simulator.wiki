@@ -15,7 +15,7 @@ Generation of realistic scenarios and resulting sensor information for perceptio
 
 
 
-**[Simulator](Simulator.md)**
+**[SimXai Simulator]**
 
 The SimXai Simulator provides users with the ability to test AV algorithms in one of several pre-made SimXai Simulator levels. The Open Source SimXai clients provide an API and examples for connecting to the Simulator for simulating traffic scenarios and replaying SimXai trajectory files. The clients allow users to configure and test any number of configurations of SimXai high-fidelity sensors.
 
