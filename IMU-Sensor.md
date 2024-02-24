@@ -33,19 +33,7 @@ Note that the simulator returns **acceleration** relative to the
 **global coordinate frame** and **angular velocity** relative to the 
 **vehicle coordinate frame**. Below is a table of each element in the message:
 
-| Type  | Name   | Units   |
-| ------------ | ------------ | |
-|Vector (Float) | Acceleration (x, y, z)| cm/s^2|
-|Vector (Float) | Angular velocity (x, y, z) | radians/s|
-|Vector (Float) | Angular acceleration (x, y, z) | radians/s^2|
-|Vector (Float) | Velocity (x, y, z) |cm/s|
-|Vector (Float) | Local acceleration (x, y, z) |cm/s^2 |
-|Vector (Float) | Local angular_velocity (x, y, z) |radians/s| |
-|Vector (Float) | Local angular_acceleration (x, y, z)|radians/s^2 |
-|Vector (Float) | Local velocity (x, y, z) |cm/s |
-|Vector (Float) | Position (x, y, z) |cm |
-|Vector (Float) | Orientation (x, y, z, w) | Quaternion|
-|Vector (Float) | Parent position (x, y, z)| cm |
-|Vector (Float) | Parent orientation (x, y, z, w)| Quaternion |
+![image](https://github.com/SimxAI/Simx-Simulator/assets/131154677/169fa9b9-ea81-41a0-af6c-0c6761f1e2fb)
+
 
 <p>&nbsp;</p>
