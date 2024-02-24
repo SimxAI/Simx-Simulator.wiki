@@ -123,8 +123,7 @@ for a revolution depends on the **horizontal revolution**.
 
 ## Visualizing LiDAR Output
 
-The output of the LiDAR can be streamed over UDP (enabled by default with the 
-[SimXai LabVIEW client](../../LV_client/quick_start/LabVIEW_client_quick_start)). 
+The output of the LiDAR can be streamed over UDP .
 To visualize the output you will need to:
 
 1. Download and run [VeloView](https://www.paraview.org/VeloView/)
